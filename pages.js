@@ -1,0 +1,2 @@
+window.CATALOG_PAGES=["pages/page-001.webp","pages/page-002.webp","pages/page-003.webp","pages/page-004.webp","pages/page-005.webp","pages/page-006.webp","pages/page-007.webp","pages/page-008.webp","pages/page-009.webp","pages/page-010.webp","pages/page-011.webp","pages/page-012.webp","pages/page-013.webp","pages/page-014.webp","pages/page-015.webp","pages/page-016.webp","pages/page-017.webp","pages/page-018.webp","pages/page-019.webp","pages/page-020.webp","pages/page-021.webp","pages/page-022.webp"];
+window.CATALOG_TITLE="Catalogue Hùng Pin";
